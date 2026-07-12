@@ -1,4 +1,4 @@
-# Fooster More Technical Assessment
+# Technical Assessment Daniel 
 
 A Spring Boot web application that displays Users and their Posts from
 [JSONPlaceholder](https://jsonplaceholder.typicode.com), backed by a PostgreSQL database.
